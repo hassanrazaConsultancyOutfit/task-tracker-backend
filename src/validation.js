@@ -5,7 +5,7 @@ export class ValidationError extends Error{
     }
 }
 
-export function validateTiltle(title){
+export function validateTitle(title){
     const trimmed = (title?? '').trim();
     if (!trimmed) throw new ValidationError('Title is required');
     if (trimmed.length > 100) {throw new ValidationError('Title must be less than 100 characters');}

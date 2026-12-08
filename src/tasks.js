@@ -13,5 +13,3 @@ export function completeTask(tasks, id) {
   const updated = tasks.map((t) => (t.id === id ? { ...t, done: true } : t));
   return { tasks: updated, task: { ...target, done: true } };
 }
-
-
